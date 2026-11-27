@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!-- Website template by freewebsitetemplates.com -->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Favourite Game</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="welcomeUser()">
+
+    <!-- Original Template Credit -->
+    <div style="background:#222; color:white; text-align:center; padding:12px;">
+        Original Template:
+        <a href="https://freewebsitetemplates.com/preview/ecologicalwebsitetemplate/index.html"
+           target="_blank"
+           style="color:lightblue;">
+           Ecothunder Website Template
+        </a>
+    </div>
+
+    <!-- Welcome Message -->
+    <div id="welcomeMessage" style="text-align:center; padding:20px;"></div>
+
+    <!-- Header -->
+    <div id="header">
+        <h1 style="text-align:center;">MY FAVOURITE GAME</h1>
+    </div>
+
+    <!-- Main Content -->
+    <div id="content">
+
+        <h2>THE HOUSE OF THE DEAD</h2>
+
+        <p>
+           My favorite game is "The House of the Dead", a horror-themed shooting game where players fight zombies and other terrifying creatures. I enjoy its thrilling atmosphere, challenging gameplay, and intense boss battles. The combination of horror, action, and suspense makes the game exciting and keeps me engaged every time I play.
+        </p>
+
+        <!-- Images -->
+        <div style="text-align:center;">
+
+            <img src="images/FAVE.jpg" style="width:400px; height:auto;" alt="The House of the Dead">
+
+           
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div id="footer">
+
+        <p>
+            Created by: HAMIM HASAN MAHMUD <br>
+            Student ID: 25319018
+        </p>
+
+    </div>
+
+    <script>
+
+        function welcomeUser(){
+
+            let name = prompt("Enter your name:");
+
+            while(name==="" || name===null){
+                name = prompt("Please enter your name:");
+            }
+
+            alert("Welcome " + name + "!");
+
+            document.getElementById("welcomeMessage").innerHTML =
+            "<h2>Welcome, " + name + "!</h2>";
+
+        }
+
+    </script>
+
+</body>
+</html>
